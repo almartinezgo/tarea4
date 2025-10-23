@@ -1,0 +1,484 @@
+/********** Template CSS **********/
+:root {
+    --primary: #3CB815;
+    --secondary: #F65005;
+    --light: #F7F8FC;
+    --dark: #111111;
+}
+
+
+/*** Section Header ***/
+.section-header {
+    position: relative;
+    padding-top: 25px;
+}
+
+.section-header::before {
+    position: absolute;
+    content: "";
+    width: 60px;
+    height: 2px;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+}
+
+.section-header::after {
+    position: absolute;
+    content: "";
+    width: 90px;
+    height: 2px;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--secondary);
+}
+
+.section-header.text-start::before,
+.section-header.text-start::after {
+    left: 0;
+    transform: translateX(0);
+}
+
+body {
+    background-color: #f2f2f2;
+}
+
+/*NAVBAR*/
+.navbar .nav-link {
+    color: #333
+}
+
+/*CAROUSEL*/
+
+#header-carousel .carousel-item {
+    background-size: contain;
+    /* muestra toda la imagen */
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 100%;
+    height: auto;
+    min-height: 400px;
+    /* puedes ajustar esta altura */
+}
+
+
+#header-carousel .carousel-caption {
+    position: absolute;
+    top: 50%;
+    left: 8%;
+    transform: translateY(-50%);
+    text-align: left;
+    color: #333;
+    max-width: 90%;
+}
+
+#header-carousel h1 {
+    line-height: 1.2;
+    font-size: 2.5rem;
+}
+
+#header-carousel .btn-success {
+    background-color: #39b54a;
+    border: none;
+}
+
+#header-carousel .btn-warning {
+    background-color: #ff5e14;
+    border: none;
+}
+
+#header-carousel .carousel-control-prev-icon,
+#header-carousel .carousel-control-next-icon {
+    background-size: 40%, 40%;
+}
+
+/*Mejores frutas*/
+.about-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.about-container {
+    display: flex;
+    align-items: center;
+    max-width: 1000px;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.about-image img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.about-text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.about-text h1 {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+.info-btn {
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #39b54a;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 28px;
+    border-radius: 25px;
+    transition: background 0.3s;
+}
+
+.info-btn:hover {
+    background-color: #2f9c3e;
+    color: #fff;
+}
+
+/*Nos caracteriza*/
+.nos-caracteriza {
+    background-color: #f9f9f9;
+    padding: 60px 20px;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+}
+
+.section-header h1 {
+    font-size: 36px;
+    color: #2d2d2d;
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 40px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.caracteristicas {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.caracteristicas>div {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px 20px;
+    width: 300px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.caracteristicas>div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+.caracteristicas img {
+    width: 60px;
+    height: 60px;
+    margin-bottom: 20px;
+}
+
+.caracteristicas h4 {
+    font-size: 22px;
+    color: #2a7a3f;
+    margin-bottom: 10px;
+}
+
+.caracteristicas p {
+    font-size: 16px;
+    color: #444;
+    margin-bottom: 20px;
+}
+
+.caracteristicas a {
+    display: inline-block;
+    font-weight: bold;
+    color: #2a7a3f;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.3s ease;
+}
+
+.caracteristicas a:hover {
+    border-color: #2a7a3f;
+}
+
+/*PRODUCTOS*/
+#prod .section-header::before {
+    left: 0;
+    transform: none;
+}
+
+#prod .section-header::after {
+    left: 0;
+    transform: none;
+}
+
+.section-header h1 {
+    font-weight: 700;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+#prod .section-header p {
+    font-size: 1.2rem;
+    color: #444;
+    margin-bottom: 10px;
+    margin-left: 0;
+}
+
+.tipo-producto {
+    background-color: #28a745;
+    color: #fff;
+    font-weight: 600;
+    padding: 10px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.tipo-producto:hover {
+    background-color: #218838;
+    color: #fff;
+}
+
+.botones-productos {
+    display: flex;
+    gap: 15px;
+    justify-content: flex-end;
+    margin-top: 60px;
+}
+
+/* Contenedor principal */
+.catalogo {
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* Filas de productos */
+.fila {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+/* Tarjeta individual */
+.tarjeta {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    text-align: center;
+    width: 30%;
+    margin: 10px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagen del producto */
+.imagen-producto {
+    background-color: #fefef7;
+    padding: 30px;
+}
+
+.imagen-producto img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Detalles */
+.detalle-producto {
+    padding: 15px 10px;
+}
+
+.nombre {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+    margin-bottom: 6px;
+}
+
+.nombre:hover {
+    color: #1b8b3a;
+}
+
+.precio {
+    display: block;
+    font-weight: 600;
+    color: #1bb35c;
+    margin-bottom: 10px;
+}
+
+/* FINCAS */
+.seccion-fincas {
+    background-color: #36a215;
+    padding: 50px 5%;
+}
+
+.cont-fincas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.info-finca {
+    flex: 1 1 60%;
+}
+
+.boton-finca {
+    flex: 1 1 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.text-finca {
+    color: #fff;
+    margin-bottom: 20px;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+h1.text-finca {
+    font-size: 40px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.enlace-boton-finca {
+    background-color: #FF5A00;
+    color: #fff;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.enlace-boton-finca:hover {
+    background-color: #be3f00;
+    color: #fff;
+}
+
+/*FOOTER*/
+.footer-container {
+    padding: 40px 0;
+    background-color: #212121;
+}
+
+.footer-container h1 {
+    font-size: 3rem;
+    color: #4CAF50;
+}
+
+.footer-container p {
+    font-size: 1.1rem;
+    color: #b6b6b6;
+}
+
+.footer-container h4 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+    color: #FFF;
+}
+
+.footer-container a {
+    color: #b6b6b6;
+    text-decoration: none;
+    font-size: 1.1rem;
+}
+
+.footer-container a:hover {
+    color: #4CAF50;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+
+    /*CAROUSEL*/
+    .carousel-caption {
+        left: 5%;
+        text-align: center;
+    }
+
+    #header-carousel h1 {
+        font-size: 2rem;
+    }
+
+    #header-carousel .btn-success,
+    #header-carousel .btn-warning {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+
+    /*PRODUCTOS*/
+    .tarjeta {
+        width: 45%;
+    }
+
+    .text-col,
+    .btn-col {
+        text-align: center;
+    }
+
+    /*FINCAS*/
+    .cont-fincas {
+        flex-direction: column;
+        text-align: left;
+    }
+
+    .info-finca,
+    .boton-finca {
+        flex: 1 1 100%;
+        align-self: start;
+    }
+
+    .boton-finca {
+        margin-top: 20px;
+    }
+
+    h1.text-finca {
+        font-size: 32px;
+    }
+
+    .text-finca {
+        font-size: 18px;
+    }
+}
